@@ -1,0 +1,20 @@
+{
+  "name": "hrahier",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "generate:school": "node scripts/generate_school_questions.mjs",
+    "generate:football": "node scripts/generate_football_questions.mjs",
+    "generate:all": "npm run generate:school && npm run generate:football",
+    "validate": "node scripts/validate_data.mjs",
+    "test": "npm run validate && node --experimental-strip-types scripts/test_engine.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

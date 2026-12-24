@@ -1,0 +1,51 @@
+[
+  {
+    "id": "school",
+    "title": "Školský megakvíz",
+    "subtitle": "Matematika, slovenčina, prvouka a svet",
+    "description": "Hravé otázky presne pre druhákov na ZŠ – počítanie, pravopis, zvieratká aj Slovensko.",
+    "badgeText": "2 000 otázok",
+    "icon": "school",
+    "theme": "amber",
+    "dataUrl": "./data/school_questions.json",
+    "dataType": "questions",
+    "categories": {
+      "matematika": "Matematika",
+      "slovensky_jazyk": "Slovenský jazyk",
+      "prvouka": "Prvouka a príroda",
+      "svet_okolo_nas": "Slovensko a svet"
+    }
+  },
+  {
+    "id": "flags",
+    "title": "Hádanie vlajok",
+    "subtitle": "Odomkni si vlajky do svojho atlasu",
+    "description": "Každé kolo má 15 vlajok z celého sveta. Uhádni krajinu a trvalo ju odomkni v zbierke!",
+    "badgeText": "195 krajín",
+    "icon": "flags",
+    "theme": "sky",
+    "dataUrl": "./data/flags.json",
+    "dataType": "flags",
+    "fixedRoundLength": 15,
+    "unlocksFlags": true
+  },
+  {
+    "id": "football",
+    "title": "Futbalový kvíz",
+    "subtitle": "Hviezdy sveta aj slovenskí Sokoli",
+    "description": "Kluby, štadióny, čísla dresov, Liga majstrov, MS 2026 a naši reprezentanti.",
+    "badgeText": "2 000 otázok",
+    "icon": "football",
+    "theme": "emerald",
+    "dataUrl": "./data/football_questions.json",
+    "dataType": "questions",
+    "categories": {
+      "hraci": "Hráči a hviezdy",
+      "slovensky_futbal": "Slovenský futbal",
+      "kluby": "Kluby",
+      "stadiony": "Štadióny",
+      "turnaje": "Turnaje a rekordy",
+      "pravidla": "Pravidlá a pojmy"
+    }
+  }
+]
